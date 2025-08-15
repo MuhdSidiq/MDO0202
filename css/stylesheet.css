@@ -1,0 +1,56 @@
+.body-container {
+    background-color: burlywood;
+    margin: 2% 8%;
+    padding: 2% 3%;
+}
+
+.nav-container {
+    background-color: #efefef;
+
+    padding: 2% 3%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border-radius: 10px;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 20%;
+}
+
+.stats-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.stats-card {
+    background-color: #fff;
+    padding: 15px 30px;
+    border-radius: 10px;
+    margin: 10px 10px;
+    min-width: 200px;
+}
+
+.data-table-container {}
+
+table {
+    width: 100%;
+    text-align: left;
+    padding: 15px;
+    background-color: white;
+    border-collapse: collapse;
+    border-radius: 10px;
+}
+
+td,
+th {
+    border: 1px solid #dddddd;
+    padding: 12px;
+}
